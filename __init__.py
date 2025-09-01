@@ -1,0 +1,1 @@
+"""Mega case tool package."""

@@ -1,0 +1,69 @@
+{
+  "14064": {
+    "status": "Готово",
+    "date": "2025-08-25",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\ChatGPT\\Автоматизация\\Мега_Хелп\\mega_case_tool\\Invoice 14064.pdf",
+    "grant_path": "F:\\Служебная\\Волонтерство 4UA\\ChatGPT\\Автоматизация\\Мега_Хелп\\mega_case_tool\\Grant Agreement 14064.pdf",
+    "invoice_number": "14064",
+    "amount": 10000.0,
+    "case_descr": "adaptive clothing and administrative",
+    "YY-MM": "25-08"
+  },
+  "12881": {
+    "status": "Деньги отправлены",
+    "date": "2025-08-20",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Invoice 12881.pdf",
+    "grant_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Agreement 12881.pdf",
+    "invoice_number": "12881",
+    "amount": 37379.0,
+    "case_descr": "aka jammers*7",
+    "YY-MM": "25-08"
+  },
+  "13370": {
+    "status": "Деньги отправлены",
+    "date": "2025-07-31",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Invoice 13370.pdf",
+    "grant_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Agreement 13370.pdf",
+    "invoice_number": "13370",
+    "amount": 18321.0,
+    "case_descr": "Dziga detectors 31*591",
+    "YY-MM": "25-07"
+  },
+  "13604": {
+    "status": "Деньги отправлены",
+    "date": "2025-07-19",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Invoice 13604.pdf",
+    "grant_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Agreement 13604.pdf",
+    "invoice_number": "13604",
+    "amount": 18786.0,
+    "case_descr": "USD 18786",
+    "YY-MM": "25-07",
+    "date_inv": "2025-07-19",
+    "amount_float": 18786.0,
+    "amount_int": 18786,
+    "amount_full": "18 786,00"
+  },
+  "13606": {
+    "status": "Деньги отправлены",
+    "date": "2025-07-17",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Invoice 13606.pdf",
+    "grant_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Agreement 13606.pdf",
+    "invoice_number": "13606",
+    "amount": 10000.0,
+    "case_descr": "adaptive clothing, administrative services",
+    "YY-MM": "25-07"
+  },
+  "13792": {
+    "status": "Деньги отправлены",
+    "date": "2025-08-30",
+    "invoice_path": "F:\\Служебная\\Волонтерство 4UA\\_Гранты\\_ХЕЛП ГЛОБАЛ КЕЙСЫ\\Invoice 13792.pdf",
+    "invoice_number": "13792",
+    "amount": 2700.0,
+    "case_descr": "Compensation for logistics",
+    "YY-MM": "25-08",
+    "date_inv": "2025-08-27",
+    "amount_float": 2700.0,
+    "amount_int": 2700,
+    "amount_full": "2 700,00"
+  }
+}
